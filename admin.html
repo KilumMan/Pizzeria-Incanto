@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - INCANTO</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <header>
+            <h1 class="logo-title">INCANTO</h1>
+            <p class="tagline">Panel de Control</p>
+        </header>
+
+        <div id="login-section">
+            <h2>Acceso Staff</h2>
+            <input type="email" id="admin-email" placeholder="Correo electronico">
+            <input type="password" id="admin-pass" placeholder="Clave de acceso">
+            <button onclick="login()">Entrar</button>
+            <a href="index.html" class="back-link">Volver al sitio web</a>
+        </div>
+
+        <div id="admin-panel" style="display:none;">
+            <h2>Pizza del Mes</h2>
+            <p style="margin-bottom: 15px; color: #666; font-size: 0.9rem;">Actualiza la sugerencia del chef visible en la web.</p>
+            
+            <input type="text" id="new-name" placeholder="Nombre de la pizza">
+            <textarea id="new-desc" placeholder="Descripcion de ingredientes..."></textarea>
+            <input type="number" id="new-price" placeholder="Precio ($)">
+            
+            <div style="text-align: left; margin-bottom: 5px; font-size: 0.9rem; font-weight: 600;">Imagen de la pizza:</div>
+            <input type="file" id="new-img" accept="image/*">
+            
+            <button id="btn-update">Publicar Cambios</button>
+            <button onclick="location.reload()" style="background-color: #666; margin-top: 10px; font-size: 1.1rem;">Cerrar Sesion</button>
+        </div>
+
+    </div>
+
+    <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>
